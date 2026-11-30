@@ -1,0 +1,9 @@
+node_modules
+dist
+mordomo.log
+mordomo.config.json
+mordomo.claude.json
+
+# tarball temporário da publicação
+mordomo-src.tgz
+.git.tgz

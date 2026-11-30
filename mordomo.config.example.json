@@ -1,0 +1,23 @@
+{
+  "agendas": [
+    "https://calendar.google.com/calendar/ical/SEU-EMAIL/private-XXXX/basic.ics"
+  ],
+  "diasDeAgenda": 14,
+  "navegador": "C:/Program Files/Zen Browser/zen.exe",
+  "presenca": { "ausenteMin": 5, "pausaMin": 3, "modoReuniao": true },
+  "atalhos": [
+    { "nome": "Projetos", "abrir": "C:/Users/voce/Documentos/Codes" },
+    { "nome": "n8n", "abrir": "https://seu-n8n.com" },
+    { "nome": "Relatório", "fluxo": "https://seu-n8n.com/webhook/relatorio" },
+    {
+      "nome": "Modo aula",
+      "passos": [
+        { "musica": "pausar" },
+        { "microfone": "ligar" },
+        { "reuniao": "proxima" },
+        { "abrir": "C:/Users/voce/Aulas" }
+      ]
+    }
+  ],
+  "codigoDoTablet": "000000"
+}
